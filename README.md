@@ -1,4 +1,3 @@
-# Time-Space-Complexities-of-Sorting-Algorithms
 # Time and Space Complexities of Sorting Algorithms
 
 ## Overview
